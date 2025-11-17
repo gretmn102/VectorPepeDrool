@@ -6,4 +6,6 @@ tags:
 ---
 # VectorPepeDrool
 
+Векторизация Пепы со слюной.
+
 ![PepeDrool.webp](https://gretmn102.github.io/VectorPepeDrool/PepeDrool.webp)
